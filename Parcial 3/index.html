@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HotWheelz — Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+
+<nav>
+  <a href="#" class="nav-logo">Hot<span>Wheelz</span><em>.</em></a>
+  <ul class="nav-links">
+    <li><a href="#">Home</a></li>
+    <li><a href="#" class="active">Shop</a></li>
+    <li><a href="#">Collections</a></li>
+    <li><a href="#">Contact Us</a></li>
+  </ul>
+  <div class="nav-icons">
+    <button aria-label="Buscar">
+      <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+    </button>
+    <button aria-label="Cuenta">
+      <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+    </button>
+    <button aria-label="Carrito" class="cart-btn">
+      <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+      <span class="cart-badge">3</span>
+    </button>
+  
+  </div>
+</nav>
+
+
+<div class="hero">
+  <div class="hero-stripes"></div>
+  <div class="hero-content">
+    
+    <h1 class="hero-title">Tienda </h1>
+    <p class="hero-subtitle">Victor le dice a joel</p>
+  </div>
+  <div class="hero-track"></div>
+</div>
+
+<!-- FILTERS BAR -->
+<div class="filters-bar">
+  <div class="filter-group">
+    <span class="filter-label">Categoría</span>
+    <select class="filter-select">
+      <option>Todos los modelos</option>
+      <option>Muscle Cars</option>
+      <option>Race Cars</option>
+      <option>Monster Trucks</option>
+      <option>Retro Classics</option>
+      <option>Track Sets</option>
+    </select>
+  </div>
+  <div class="filter-group">
+    <span class="filter-label">Precio</span>
+    <select class="filter-select">
+      <option>All Price</option>
+      <option>Menos de $10</option>
+      <option>$10 — $25</option>
+      <option>$25 — $50</option>
+      <option>Más de $50</option>
+    </select>
+  </div>
+  <div class="filter-group">
+    <span class="filter-label">Serie</span>
+    <select class="filter-select">
+      <option>Todas las series</option>
+      <option>Treasure Hunt</option>
+      <option>Super Treasure Hunt</option>
+      <option>HW Race Day</option>
+      <option>Collector Edition</option>
+    </select>
+  </div>
+  <div class="filters-right">
+    <span class="sort-label">Sort by</span>
+    <select class="sort-select">
+      <option>Más popular</option>
+      <option>Precio: menor</option>
+      <option>Precio: mayor</option>
+      <option>Novedad</option>
+    </select>
+    <div class="view-btns">
+      <button class="view-btn active" data-view="grid2" title="2 columnas">
+        <svg viewBox="0 0 16 16" fill="currentColor"><rect x="1" y="1" width="6" height="6"/><rect x="9" y="1" width="6" height="6"/><rect x="1" y="9" width="6" height="6"/><rect x="9" y="9" width="6" height="6"/></svg>
+      </button>
+      <button class="view-btn" data-view="grid3" title="3 columnas">
+        <svg viewBox="0 0 16 16" fill="currentColor"><rect x="0" y="1" width="4" height="6"/><rect x="6" y="1" width="4" height="6"/><rect x="12" y="1" width="4" height="6"/><rect x="0" y="9" width="4" height="6"/><rect x="6" y="9" width="4" height="6"/><rect x="12" y="9" width="4" height="6"/></svg>
+      </button>
+      <button class="view-btn" data-view="list" title="Lista">
+        <svg viewBox="0 0 16 16" fill="currentColor"><rect x="1" y="1" width="14" height="4"/><rect x="1" y="7" width="14" height="4"/><rect x="1" y="13" width="14" height="2"/></svg>
+      </button>
+      <button class="view-btn" data-view="compact" title="Compacto">
+        <svg viewBox="0 0 16 16" fill="currentColor"><rect x="1" y="1" width="14" height="2"/><rect x="1" y="5" width="14" height="2"/><rect x="1" y="9" width="14" height="2"/><rect x="1" y="13" width="14" height="2"/></svg>
+      </button>
+    </div>
+  </div>
+</div>
+
+
+<main class="shop-main">
+  <div class="products-grid" id="productsGrid">
+
+    <!-- CARD 1 -->
+    <div class="product-card">
+      <div class="card-img-wrap">
+       
+        <img src="https://images-cdn.ubuy.co.in/64779a4ca0518d76e9218538-hot-wheels-39-69-copo-camaro.jpg" alt="Camaro '69 Collector">
+      </div>
+
+      <div class="card-info">
+      
+        <h3 class="card-title">Camaro '69 Collector</h3>
+        <div class="card-price-row">
+      
+          <span class="price-old">$12.99</span>
+        </div>
+        <p class="card-desc">Die-cast metal body con pintura flame, llantas de goma real y ruedas cromadas. Edición limitada en escala 1:64.</p>
+        <div class="card-actions">
+          <button class="btn-cart" aria-label="Agregar al carrito"><span>Añadir al carrito</span></button>
+          <button class="btn-wishlist" aria-label="Lista de deseos"><span class="heart">♡</span> Lista de deseos</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="product-card">
+      <div class="card-img-wrap">
+        
+          <img src="https://http2.mlstatic.com/D_NQ_NP_2X_883101-MCO80206579249_102024-F.webp" alt="Speed Racer Pro F1">
+      </div>
+      <div class="card-info">
+      
+        <h3 class="card-title">Speed Racer Pro F1</h3>
+        <div class="card-price-row">
+          <span class="price">$42.99</span>
+        </div>
+        <p class="card-desc">Réplica oficial de monoplaza F1 con detalles ultra-realistas, alerón trasero ajustable y acabado holográfico exclusivo Race Day.</p>
+        <div class="card-actions">
+          <button class="btn-cart" aria-label="Agregar al carrito"><span>Añadir al carrito</span></button>
+          <button class="btn-wishlist" aria-label="Lista de deseos"><span class="heart">♡</span> Lista de deseos</button>
+        </div>
+      </div>
+    </div>
+
+ 
+    <div class="product-card">
+      <div class="card-img-wrap">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_907968-MCO101810853979_122025-F.webp" alt="Dodge Challenger SRT">
+      </div>
+      <div class="card-info">
+        
+        <h3 class="card-title">Dodge Challenger SRT</h3>
+        <div class="card-price-row">
+          <span class="price">$9.99</span>
+        </div>
+        <p class="card-desc">Muscle car americano clásico con carrocería die-cast pesada, ventanas tintadas y pintura especular en negro Phantom. HW Muscle Cars 2024.</p>
+        <div class="card-actions">
+          <button class="btn-cart" aria-label="Agregar al carrito"><span>Añadir al carrito</span></button>
+          <button class="btn-wishlist" aria-label="Lista de deseos"><span class="heart">♡</span> Lista de deseos</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="product-card">
+      <div class="card-img-wrap">
+        
+         <img src="https://http2.mlstatic.com/D_NQ_NP_2X_951084-MCO93184005613_092025-F.webp" alt="Carrito">
+        
+      
+      </div>
+      <div class="card-info">
+      
+        <h3 class="card-title">Lambo Huracán HW</h3>
+        <div class="card-price-row">
+          <span class="price">$349.00</span>
+        </div>
+        <p class="card-desc">Réplica premium 1:18 con puertas funcionales, motor detallado y acabado en fibra de carbono auténtica. Collector's Premium — solo 500 unidades.</p>
+        <div class="card-actions">
+          <button class="btn-cart" aria-label="Agregar al carrito"><span>Añadir al carrito</span></button>
+          <button class="btn-wishlist" aria-label="Lista de deseos"><span class="heart">♡</span> Lista de deseos</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 5 -->
+    <div class="product-card">
+      <div class="card-img-wrap">
+        
+         <img src="https://http2.mlstatic.com/D_NQ_NP_2X_882748-CBT77082804513_062024-F.webp" alt="Monster Grave Digger">
+      </div>
+      <div class="card-info">
+       
+        <h3 class="card-title">Monster Grave Digger</h3>
+        <div class="card-price-row">
+          <span class="price">$14.99</span>
+        </div>
+        <p class="card-desc">Icónico Monster Truck verde con calaveras, ruedas oversized de goma maciza y suspensión articulada funcional para terrenos imposibles.</p>
+        <div class="card-actions">
+          <button class="btn-cart"><span>Add to cart</span></button>
+          <button class="btn-wishlist"><span class="heart">♡</span> Wishlist</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 6 -->
+    <div class="product-card">
+      <div class="card-img-wrap">
+        
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_678942-MCO82561115350_032025-F.webp" alt="Ultimate Track Set Pro">
+      </div>
+      <div class="card-info">
+       
+        <h3 class="card-title">Ultimate Track Set Pro</h3>
+        <div class="card-price-row">
+          <span class="price">$89.99</span>
+        </div>
+        <p class="card-desc">Pista de 4 metros con looping 360°, lanzador turbo, zona de crash y 2 coches exclusivos incluidos. Compatible con modelos estándar 1:64.</p>
+        <div class="card-actions">
+          <button class="btn-cart"><span>Add to cart</span></button>
+          <button class="btn-wishlist"><span class="heart">♡</span> Wishlist</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="show-more-wrap">
+    <button class="btn-more">Mostrar más</button>
+  </div>
+</main>
+
+
+<section class="newsletter">
+  <div class="nl-track-top"></div>
+  
+  <div class="nl-content">
+    <h2 class="nl-title">Join Our <span class="accent">Newsletter</span></h2>
+    <p class="nl-sub">Sign up for deals, new products and promotions</p>
+    <div class="nl-form">
+      <div class="nl-input-wrap">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+        <input type="email" class="nl-input" placeholder="Email address">
+      </div>
+      <button class="nl-btn">Signup</button>
+    </div>
+  </div>
+  <div class="nl-track-bot"></div>
+</section>
+
+
+<footer>
+  <div class="footer-main">
+    <div class="footer-brand">
+      <div class="footer-logo">Hot<span>Wheelz</span>.</div>
+      
+    </div>
+    <ul class="footer-nav">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Shop</a></li>
+      <li><a href="#">Collections</a></li>
+      <li><a href="#">Blog</a></li>
+      <li><a href="#">Contact Us</a></li>
+    </ul>
+    <div class="social-icons">
+      <button class="social-btn" aria-label="Instagram">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+      </button>
+      <button class="social-btn" aria-label="Facebook">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+      </button>
+      <button class="social-btn" aria-label="YouTube">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copy">hor hor hor hor hor</p>
+  
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
